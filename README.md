@@ -48,14 +48,4 @@ source venv/bin/activate  # On MacOS/Linux
 pytest test_app.py
 ```
 
-## 5. Upload to GitHub easily
 
-1. Initialize Git Repo: `git init`
-2. Add files: `git add .` (Make sure `.gitignore` is present so database/virtual environment files are skipped).
-3. Commit: `git commit -m "Initial commit"`
-4. Push to remote: 
-   ```bash
-   git branch -M main
-   git remote add origin YOUR_REPO_URL
-   git push -u origin main
-   ```
